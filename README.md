@@ -11,7 +11,7 @@ session list and status store, so switching costs no re-fetch and closing never 
 - Live status dot per tab: running, waiting for a question, waiting for approval, plan review, finished in background.
 - `+` creates a placeholder tab immediately; it binds to the session when the first message is sent.
 - Tabs persist across reloads (order, closed set and active tab); a draft tab is intentionally transient.
-- Click and close work with a single click; middle-click closes; drag to reorder; double-click on a tab title renames nothing — rename stays in the sidebar.
+- Single click switches, `×` closes, middle-click closes, drag reorders. Rename and archive stay in the sidebar; the tab context menu offers close, close others, reveal and archive.
 - The strip disappears when a right-hand panel is open, and can be hidden from its own toolbar.
 
 ## Install
@@ -20,7 +20,11 @@ session list and status store, so switching costs no re-fetch and closing never 
 dsh plugin --profile web add dsh-tabbar-native
 ```
 
-Or add this repository as a plugin index source and install it from **Plugins → Discover**.
+Or add this repository's index as a plugin index source and install it from **Plugins → Discover**:
+
+```text
+https://raw.githubusercontent.com/WentaoLi-Med/dsh-tabbar-native/main/index.json
+```
 
 ## Compatibility
 
@@ -32,7 +36,7 @@ Or add this repository as a plugin index source and install it from **Plugins �
 
 - The strip is rendered by DOM injection into the main column; a future layout change can require an update.
 - Draft tabs are not persisted: reloading drops a draft that has no session yet.
-- No i18n beyond English and Chinese UI strings from DSH; no per-plugin settings.
+- UI strings ship in Simplified Chinese and English only; there are no per-plugin settings.
 
 ## Development
 

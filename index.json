@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Jerry's DSH plugins",
+    "zh": "Jerry 的 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins for the DeepSeek Harness Web UI.",
+    "zh": "DeepSeek Harness Web UI 的插件。"
+  },
+  "metadata": {
+    "categories": {
+      "session": {
+        "title": {
+          "en": "Session",
+          "zh": "会话"
+        }
+      }
+    },
+    "labels": {
+      "ui": {
+        "title": {
+          "en": "Interface",
+          "zh": "界面"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-tabbar-native",
+      "title": {
+        "en": "Session tab bar",
+        "zh": "会话标签栏"
+      },
+      "description": {
+        "en": "Browser-style session tabs in the top strip with live status, drag reorder and reload restore.",
+        "zh": "顶部浏览器式会话标签：状态点、拖拽排序、刷新恢复。"
+      },
+      "icon": "icons/dsh-tabbar-native.svg",
+      "author": "Jerry Li",
+      "homepage": "https://github.com/WentaoLi-Med/dsh-tabbar-native#readme",
+      "repository": {
+        "url": "https://github.com/WentaoLi-Med/dsh-tabbar-native"
+      },
+      "metadata": {
+        "category": "session",
+        "labels": [
+          "ui"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.12",
+          "publishTimestamp": 1796729504,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/WentaoLi-Med/dsh-tabbar-native",
+            "commit": "0f4cc5de99f08ff27224c6efb8f217bbe1fab9d3"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.2 <0.3.0-0"
+          }
+        }
+      ]
+    }
+  ]
+}
