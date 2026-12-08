@@ -1,0 +1,4 @@
+# dsh-tabbar-native — one bundle row; the whole feature lives in the browser half.
+- insert:
+    - id: session-tabbar-native
+      name: dsh-tabbar-native

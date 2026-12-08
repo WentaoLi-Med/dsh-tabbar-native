@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session tab bar",
+    "description": "Adds browser-style session tabs to the top strip: one tab per session with live status (running / waiting for a question / waiting for approval / plan review / finished in background), click to switch, drag to reorder, close without archiving. Click + for a new tab; the tab binds to the session once its first message is sent. Sessions stay native — this plugin only renders the strip."
+  }
+}
