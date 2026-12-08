@@ -1,5 +1,7 @@
 # dsh-tabbar-native
 
+English | [简体中文](README.zh-CN.md)
+
 Browser-style session tabs for the DeepSeek Harness (DSH) Web UI. One tab per session at the top of the app:
 switch by click, reorder by drag, close a tab without archiving or stopping the session.
 

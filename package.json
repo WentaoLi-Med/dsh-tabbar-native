@@ -18,6 +18,7 @@
     "cordis.patch.yml",
     "locale",
     "README.md",
+    "README.zh-CN.md",
     "LICENSE"
   ],
   "dsh": {
