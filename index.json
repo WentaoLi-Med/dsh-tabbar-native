@@ -54,9 +54,7 @@
           "version": "0.1.12",
           "publishTimestamp": 1796729504,
           "source": {
-            "type": "git",
-            "url": "https://github.com/WentaoLi-Med/dsh-tabbar-native",
-            "commit": "0f4cc5de99f08ff27224c6efb8f217bbe1fab9d3"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.3-alpha.2 <0.3.0-0"
