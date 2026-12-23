@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/WentaoLi-Med/dsh-tabbar-native/main/index.json
 
 ## 兼容性
 
-- DSH `>=0.2.3-alpha.2 <0.3.0-0`。已在 0.2.3-alpha.2 与 0.2.3-alpha.4 上实测（标签、切换、关闭、刷新恢复、
+- DSH `>=0.2.3-alpha.2 <0.4.0-0`。已在 0.2.3-alpha.2、0.2.3-alpha.4 与 0.3.0-rc.4/rc.5 上实测（标签、切换、关闭、刷新恢复、
   草稿换绑、390 px 窄屏、深色主题、卸载）。
 - 仅 Web UI。桌面端（`desktop` profile）不支持：未实测，且 `platform` 声明为 `web`。
 

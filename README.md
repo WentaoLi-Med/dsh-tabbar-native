@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/WentaoLi-Med/dsh-tabbar-native/main/index.json
 
 ## Compatibility
 
-- DSH `>=0.2.3-alpha.2 <0.3.0-0`. Verified on 0.2.3-alpha.2 and 0.2.3-alpha.4 (tabs, switching, closing,
+- DSH `>=0.2.3-alpha.2 <0.4.0-0`. Verified on 0.2.3-alpha.2, 0.2.3-alpha.4, 0.3.0-rc.4 and 0.3.0-rc.5 (tabs, switching, closing,
   reload restore, draft binding, narrow 390 px, dark theme, uninstall).
 - Web UI only. The desktop app (`desktop` profile) is not supported: it is not tested and the `platform` is declared as `web`.
 
