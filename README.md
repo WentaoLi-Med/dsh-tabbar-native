@@ -22,11 +22,13 @@ session list and status store, so switching costs no re-fetch and closing never 
 dsh plugin --profile web add dsh-tabbar-native
 ```
 
-Or add this repository's index as a plugin index source and install it from **Plugins → Discover**:
+Or add this repository's index as a plugin index source and install it from **Plugins → Discover** (prefer the jsDelivr mirror; if it is unavailable, use the GitHub raw URL):
 
 ```text
-https://raw.githubusercontent.com/WentaoLi-Med/dsh-tabbar-native/main/index.json
+https://cdn.jsdelivr.net/gh/WentaoLi-Med/dsh-tabbar-native@main/index.json
 ```
+
+Fallback: `https://raw.githubusercontent.com/WentaoLi-Med/dsh-tabbar-native/main/index.json`
 
 ## Compatibility
 

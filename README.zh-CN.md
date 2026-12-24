@@ -22,11 +22,13 @@ DeepSeek Harness（DSH）Web UI 的浏览器式会话标签栏：应用顶部每
 dsh plugin --profile web add dsh-tabbar-native
 ```
 
-或者在「插件 → 发现」里添加本仓库的索引源，再从列表安装：
+或者在「插件 → 发现」里添加本仓库的索引源，再从列表安装（优先用 jsDelivr 镜像，不可达时用 GitHub raw）：
 
 ```text
-https://raw.githubusercontent.com/WentaoLi-Med/dsh-tabbar-native/main/index.json
+https://cdn.jsdelivr.net/gh/WentaoLi-Med/dsh-tabbar-native@main/index.json
 ```
+
+备用：`https://raw.githubusercontent.com/WentaoLi-Med/dsh-tabbar-native/main/index.json`
 
 ## 兼容性
 
