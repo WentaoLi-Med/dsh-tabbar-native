@@ -22,7 +22,7 @@ window.__ModuleLoader__.load({
     const BACKUP_KEY = 'dsh-session-tabbar.v1.backup'
     const GLOBAL = '__dshSessionTabbar'
     const SOURCE = 'sessionTabbar'
-    const VERSION = '0.1.11'
+    const VERSION = '0.1.14'
     const bridge = { menus: null, actions: null }
 
     const WORDS = {
@@ -229,6 +229,7 @@ window.__ModuleLoader__.load({
       let list = null
       let tools = null
       let style = null
+      let keyListener = null
       let observer = null
       let observedPanel = null
       let safety = null
@@ -479,15 +480,24 @@ window.__ModuleLoader__.load({
 
         host.append(list, add, tools)
 
-        const onKey = (event) => {
+        keyListener = (event) => {
           if (event.isComposing || event.keyCode === 229) return
           if ((event.metaKey || event.ctrlKey) && event.shiftKey && String(event.key).toLowerCase() === 't') {
             event.preventDefault()
-            const id = state.closed.pop()
-            if (id && sessions().byId[id]) { if (!state.ids.includes(id)) state.ids.push(id); persist(); navigate(id); sync() }
+            while (state.closed.length) {
+              const id = state.closed.pop()
+              if (!sessions().byId[id]) continue
+              if (!state.ids.includes(id)) state.ids.push(id)
+              persist()
+              navigate(id)
+              sync()
+              break
+            }
           }
         }
-        host.addEventListener('keydown', onKey)
+        // Listen on the window: the strip itself is not focusable, so a listener on
+        // the host only worked after a button inside it had taken focus.
+        window.addEventListener('keydown', keyListener)
         host.addEventListener('auxclick', (event) => {
           if (event.button !== 1) return
           const cell = event.target.closest('[data-tab-id]')
@@ -748,6 +758,7 @@ window.__ModuleLoader__.load({
         alive = false
         if (timer !== null) clearTimeout(timer)
         if (safety !== null) clearInterval(safety)
+        if (keyListener) window.removeEventListener('keydown', keyListener)
         observer?.disconnect()
         style?.remove()
         host?.remove()
