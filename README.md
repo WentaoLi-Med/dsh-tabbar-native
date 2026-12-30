@@ -50,10 +50,9 @@ tab bar does not change any session, transcript or sidebar state.
 
 ## Compatibility
 
-- DSH `>=0.2.3-alpha.2 <0.4.0-0`. Verified on 0.2.3-alpha.2, 0.2.3-alpha.4 and 0.3.0-rc.4 (tabs, switching,
-  closing, reload restore, draft binding, narrow 390 px, dark theme, uninstall). Re-checked on 0.3.0-rc.5 on
-  2026-12-25 from a fresh profile installed from npm (mount, tabs, close/reopen, reload, hide toggle, dark theme,
-  390 px, uninstall).
+- DSH `>=0.3.0-rc.5 <0.5.0-0`. Verified on 0.3.0-rc.5 on 2026-12-25 from a fresh profile installed from npm
+  (mount, tabs, close/reopen, reload, hide toggle, dark theme, 390 px, uninstall). Re-checked on 0.4.0-rc.2 on
+  2026-12-29 in an isolated profile (mount, version, tab open/switch, UI smoke, no console or page errors).
 - Web UI only. The desktop app (`desktop` profile) is not supported: it is not tested and `platform` is declared `web`.
 
 ## Limitations
@@ -61,6 +60,14 @@ tab bar does not change any session, transcript or sidebar state.
 - The strip is inserted into the conversation column's DOM; a future layout change can require an update.
 - Draft tabs are not persisted: reloading drops a draft that has no session yet.
 - UI strings ship in Simplified Chinese and English only; there are no per-plugin settings.
+
+## Feedback
+
+Issues and ideas are welcome: <https://github.com/WentaoLi-Med/dsh-tabbar-native/issues/new/choose>
+
+Bug reports, DSH compatibility problems and feature requests each have a template. Please include your DSH
+version (`dsh --version`) and the steps that reproduce the problem — that is usually all it takes to fix it.
+What the next version changes is driven by what real use turns up.
 
 ## Development
 

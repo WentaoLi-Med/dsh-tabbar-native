@@ -2,6 +2,9 @@
 
 ## 0.1.14 — 2026-12-26
 
+- Compatibility: DSH 0.4.0-rc.2 support; `engines.dsh` is now `>=0.3.0-rc.5 <0.5.0-0`.
+- Compatibility: keep the `uiSession.sessionStatus` inject key so the same build runs on DSH 0.3.0-rc.5
+  (dotted associated keys) and 0.4.0-rc.2 (which still normalizes dotted keys to `:`).
 - Fix: `Ctrl/Cmd+Shift+T` (reopen the most recently closed tab) now works with focus anywhere in the page; it used
   to respond only when focus was inside the tab strip. If the most recent closed tab can no longer be resolved,
   the shortcut skips to the next one.

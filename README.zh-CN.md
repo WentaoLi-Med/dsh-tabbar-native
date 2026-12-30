@@ -44,9 +44,9 @@ dsh plugin --profile web remove dsh-tabbar-native
 
 ## 兼容性
 
-- DSH `>=0.2.3-alpha.2 <0.4.0-0`。已在 0.2.3-alpha.2、0.2.3-alpha.4 与 0.3.0-rc.4 上实测（标签、切换、关闭、
-  刷新恢复、草稿换绑、390 px 窄屏、深色主题、卸载）。0.3.0-rc.5 于 2026-12-25 在全新 profile 上从 npm 安装后复测
-  （挂载、标签、关闭/恢复、刷新、隐藏开关、深色主题、390 px、卸载）。
+- DSH `>=0.3.0-rc.5 <0.5.0-0`。0.3.0-rc.5 于 2026-12-25 在全新 profile 上从 npm 安装后实测（挂载、标签、
+  关闭/恢复、刷新、隐藏开关、深色主题、390 px、卸载）。0.4.0-rc.2 于 2026-12-29 在隔离 profile 复测
+  （挂载、版本号、打开/切换标签、UI 冒烟，无控制台或页面错误）。
 - 仅 Web UI。桌面端（`desktop` profile）不支持：未实测，且 `platform` 声明为 `web`。
 
 ## 限制
@@ -54,6 +54,13 @@ dsh plugin --profile web remove dsh-tabbar-native
 - 标签条通过注入会话栏 DOM 实现，将来 DSH 布局大改可能需要跟着更新。
 - 草稿标签不持久化：没有会话的草稿在刷新后消失。
 - 界面文案只有简体中文和英文两种；没有每个插件的设置项。
+
+## 反馈
+
+问题和新想法都欢迎提：<https://github.com/WentaoLi-Med/dsh-tabbar-native/issues/new/choose>
+
+Bug、DSH 兼容问题和功能需求各有模板；提的时候带上 DSH 版本（`dsh --version`）和复现步骤，通常就足够定位和修好了。
+下一版改什么，由真实使用中报上来的问题决定。
 
 ## 开发
 
