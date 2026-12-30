@@ -46,7 +46,7 @@ Record each run here (version, date, result):
 | 0.2.3-alpha.4 | 2026-12-14 | pass |
 | 0.3.0-rc.4 | 2026-12-23 | pass |
 | 0.3.0-rc.5 | 2026-12-25 | fresh-profile install from npm; mount, tabs, close/reopen, reload, hide toggle, dark, 390 px, uninstall pass |
-| 0.4.0-rc.2 | 2026-12-29 | isolated profile install from local adapted 0.1.14 build; mount, version, tab open/switch, UI smoke pass |
+| 0.4.0-rc.2 | 2026-12-30 | fresh isolated profile, npm 0.1.15: mount, version 0.1.15, 3 tabs, close/reopen shortcut (focus body + sidebar), hide toggle, reload restore, 390 px; no console or page errors |
 
 The 0.3.0-rc.5 run on 2026-12-25 was automated with a throwaway Chromium (Playwright) against a fresh profile
 installed from npm.
