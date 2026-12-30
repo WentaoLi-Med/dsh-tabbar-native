@@ -22,7 +22,7 @@ window.__ModuleLoader__.load({
     const BACKUP_KEY = 'dsh-session-tabbar.v1.backup'
     const GLOBAL = '__dshSessionTabbar'
     const SOURCE = 'sessionTabbar'
-    const VERSION = '0.1.14'
+    const VERSION = '0.1.15'
     const bridge = { menus: null, actions: null }
 
     const WORDS = {

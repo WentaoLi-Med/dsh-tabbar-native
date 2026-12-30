@@ -1,6 +1,6 @@
 {
   "name": "dsh-tabbar-native",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "description": "Browser-style session tabs in the DSH Web UI top strip, using native session state. · DSH 顶部浏览器式会话标签栏。",
   "type": "module",
   "main": "index.js",
